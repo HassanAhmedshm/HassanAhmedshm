@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Hassan Ahmed — Full-Stack Developer &amp; AI Product Builder">
+  <defs>
+    <pattern id="dotGrid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.15" fill="#2f80c4" fill-opacity="0.16" />
+    </pattern>
+    <radialGradient id="heroGlow-light" cx="15%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#2f80c4" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#2f80c4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="dividerGrad-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f80c4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#1b5e91" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#2f80c4" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .h-path {
+        stroke-dasharray: 2600;
+        stroke-dashoffset: 0;
+        animation: drawH 1.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .live-pulse {
+        animation: pulseDot 2.2s ease-in-out infinite;
+      }
+      @keyframes drawH {
+        from { stroke-dashoffset: 2600; opacity: 0.35; }
+        to { stroke-dashoffset: 0; opacity: 1; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .h-path, .live-pulse { animation: none; stroke-dashoffset: 0; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="249" rx="16" fill="#f8f9fa" stroke="#e4e4e7" />
+  <rect x="1" y="1" width="898" height="248" rx="15.5" fill="url(#dotGrid-light)" />
+  <rect x="1" y="1" width="898" height="248" rx="15.5" fill="url(#heroGlow-light)" />
+
+  <!-- Subtle H monogram emblem -->
+  <g transform="translate(38, 42) scale(0.33)">
+    <path d="M 262.5,95.6 C 262.5,175.6 252.5,245.6 247.5,275.6 C 242.5,310.6 202.5,313.6 197.5,295.6 C 192.5,277.6 227.5,250.6 262.5,240.6 C 292.5,230.6 312.5,220.6 337.5,210.6 C 365.0,199.6 395.0,130.6 382.5,105.6 C 370.0,80.6 317.5,140.0 317.5,235.6 C 317.5,295.6 327.5,355.6 307.5,380.6 C 287.5,410.6 202.5,420.6 157.5,360.6 C 117.5,305.6 117.5,205.6 167.5,150.6 C 192.5,125.6 217.5,120.6 232.5,130.6" fill="none" stroke="#2f80c4" stroke-opacity="0.22" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+    <path class="h-path" d="M 262.5,95.6 C 262.5,175.6 252.5,245.6 247.5,275.6 C 242.5,310.6 202.5,313.6 197.5,295.6 C 192.5,277.6 227.5,250.6 262.5,240.6 C 292.5,230.6 312.5,220.6 337.5,210.6 C 365.0,199.6 395.0,130.6 382.5,105.6 C 370.0,80.6 317.5,140.0 317.5,235.6 C 317.5,295.6 327.5,355.6 307.5,380.6 C 287.5,410.6 202.5,420.6 157.5,360.6 C 117.5,305.6 117.5,205.6 167.5,150.6 C 192.5,125.6 217.5,120.6 232.5,130.6" fill="none" stroke="#1b5e91" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Signature vertical line divider -->
+  <rect x="236" y="42" width="2" height="166" rx="1" fill="url(#dividerGrad-light)" />
+
+  <!-- Location / Role status strip -->
+  <circle class="live-pulse" cx="279" cy="57" r="4" fill="#16a34a" />
+  <text x="292" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#52525b">6TH OF OCTOBER CITY, EGYPT · CO-FOUNDER @ SYSTEMY</text>
+
+  <!-- Display Name -->
+  <text x="272" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#111113">Hassan Ahmed</text>
+
+  <!-- Subtitle -->
+  <text x="272" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1b5e91">Full-Stack Developer &amp; AI Product Builder</text>
+
+  <!-- Craft line -->
+  <text x="272" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#52525b">Web applications · Offline-first tools · Practical AI</text>
+
+  <!-- Hairline & Highlights Strip -->
+  <line x1="272" y1="196" x2="862" y2="196" stroke="#e4e4e7" />
+  <text x="272" y="219" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Live in production · ISEF 2025 Finalist · NASA Space Apps 2025 · OTU B.Tech IT</text>
+</svg>

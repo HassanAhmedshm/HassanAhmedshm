@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="292" height="168" viewBox="0 0 292 168" role="img" aria-label="AG">
+  <rect x="0.5" y="0.5" width="291" height="167" rx="14" fill="#ffffff" stroke="#e4e4e7" />
+
+  <rect x="20" y="18" width="122" height="21" rx="10.5" fill="rgba(47, 128, 196, 0.10)" stroke="rgba(47, 128, 196, 0.35)" />
+  <text x="81" y="32" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.6" fill="#1b5e91">LOCAL-FIRST PYTHON</text>
+
+  <text x="20" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3" fill="#111113">AG</text>
+
+  <text x="20" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#52525b">Desktop automation letting AI</text>
+  <text x="20" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#52525b">models control mouse, keyboard,</text>
+  <text x="20" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" fill="#52525b">web search &amp; terminal tasks.</text>
+
+  <rect x="20" y="135" width="92" height="20" rx="6" fill="#f1f5f9" stroke="#d4d4d8" />
+  <text x="66" y="148.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.8" fill="#52525b">Desktop Agent</text>
+
+  <text x="272" y="149" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1b5e91">Explore →</text>
+</svg>
