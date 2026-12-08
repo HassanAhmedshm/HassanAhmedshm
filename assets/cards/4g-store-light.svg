@@ -1,32 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="4G Phone Store — Live in production">
-  <defs>
-    <style>
-      .dot-live { animation: pulse 2.2s ease-in-out infinite; }
-      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
-      @media (prefers-reduced-motion: reduce) { .dot-live { animation: none; opacity: 1; } }
-    </style>
-  </defs>
-  <rect x="0.5" y="0.5" width="899" height="139" rx="14" fill="#ffffff" stroke="#e4e4e7" />
-  <rect x="16" y="20" width="3" height="100" rx="1.5" fill="#16a34a" />
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120" role="img" aria-label="4G Phone Store — 4g-phone.com">
+  <rect x="0.5" y="0.5" width="899" height="119" rx="14" fill="#ffffff" stroke="#e4e4e7" />
 
-  <!-- Top Row -->
-  <rect x="34" y="18" width="154" height="22" rx="11" fill="rgba(22, 163, 74, 0.10)" stroke="rgba(22, 163, 74, 0.35)" />
-  <circle class="dot-live" cx="47" cy="29" r="3.5" fill="#16a34a" />
-  <text x="57" y="32.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#16a34a">LIVE IN PRODUCTION</text>
+  <!-- Top Row: Title + Subtle Static Live Dot beside Domain -->
+  <text x="30" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#111113">4G Phone Store</text>
+  <circle cx="776" cy="34" r="3.5" fill="#16a34a" />
+  <text x="870" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#52525b">4g-phone.com</text>
 
-  <rect x="760" y="18" width="114" height="22" rx="6" fill="#f1f5f9" stroke="#e4e4e7" />
-  <text x="817" y="32.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525b">4g-phone.com</text>
+  <!-- Summary -->
+  <text x="30" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#52525b">Online storefront and owner admin dashboard for an Egyptian phone retailer with WhatsApp ordering.</text>
 
-  <!-- Title & Summary -->
-  <text x="34" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.4" fill="#111113">4G Phone Store</text>
-  <text x="34" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#52525b">Live online storefront and owner admin dashboard for an Egyptian phone retailer with WhatsApp ordering.</text>
-
-  <!-- Tags + CTA -->
-  <rect x="34" y="102" width="109" height="21" rx="6" fill="#f1f5f9" stroke="#d4d4d8" />
-  <text x="88.5" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525b">Live Storefront</text>
-  <rect x="151" y="102" width="109" height="21" rx="6" fill="#f1f5f9" stroke="#d4d4d8" />
-  <text x="205.5" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525b">Admin Dashboard</text>
-  <rect x="268" y="102" width="121" height="21" rx="6" fill="#f1f5f9" stroke="#d4d4d8" />
-  <text x="328.5" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#52525b">WhatsApp Ordering</text>
-  <text x="874" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#1b5e91">Visit live site ↗</text>
+  <!-- CTA -->
+  <text x="870" y="98" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" fill="#1b5e91">Visit live site ↗</text>
 </svg>

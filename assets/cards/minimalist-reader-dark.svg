@@ -1,24 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="442" height="156" viewBox="0 0 442 156" role="img" aria-label="Minimalist: Reader">
-  <rect x="0.5" y="0.5" width="441" height="155" rx="14" fill="#121212" stroke="#27272a" />
-
-  <!-- Top Eyebrow + Status -->
-  <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#4d9fd8">03 · ANDROID APP</text>
-  <rect x="350" y="17" width="68" height="21" rx="10.5" fill="#18181b" stroke="#27272a" />
-  <text x="384" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#a1a1aa">ZERO ADS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="126" viewBox="0 0 442 126" role="img" aria-label="Minimalist: Reader">
+  <rect x="0.5" y="0.5" width="441" height="125" rx="14" fill="#121212" stroke="#27272a" />
 
   <!-- Title -->
-  <text x="24" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#f4f4f5">Minimalist: Reader</text>
+  <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#f4f4f5">Minimalist: Reader</text>
 
   <!-- Two crisp body lines -->
-  <text x="24" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a1a1aa">Lightweight document reader for PDF, Office</text>
-  <text x="24" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a1a1aa">suites, e-books, comics, and source code.</text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#a1a1aa">Lightweight document reader for PDF, Office</text>
+  <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#a1a1aa">suites, e-books, comics, and source code.</text>
 
-  <!-- Footer chips + CTA -->
-  <rect x="24" y="121" width="80" height="21" rx="6" fill="#18181b" stroke="#2e2e34" />
-  <text x="64" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Android App</text>
-  <rect x="111" y="121" width="86" height="21" rx="6" fill="#18181b" stroke="#2e2e34" />
-  <text x="154" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Multi-format</text>
-  <rect x="204" y="121" width="92" height="21" rx="6" fill="#18181b" stroke="#2e2e34" />
-  <text x="250" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Offline-first</text>
-  <text x="418" y="135" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4d9fd8">Case study ↗</text>
+  <!-- CTA -->
+  <text x="418" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4d9fd8">Case study ↗</text>
 </svg>

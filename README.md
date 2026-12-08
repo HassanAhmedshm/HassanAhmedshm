@@ -4,7 +4,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Hassan Ahmed — Full-Stack Developer & AI Product Builder" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Hassan Ahmed — Full-Stack Developer" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 </a>
 
@@ -14,28 +14,28 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-hassanahmedshm.github.io-2f80c4?style=flat-square&labelColor=121212)](https://hassanahmedshm.github.io)
 [![CV](https://img.shields.io/badge/CV-PDF-121212?style=flat-square&labelColor=2f80c4)](https://hassanahmedshm.github.io/Hassan_Ahmed_CV.pdf)
 [![Case Studies](https://img.shields.io/badge/Case_Studies-Repo-121212?style=flat-square&logo=github&logoColor=white&labelColor=18181b)](https://github.com/HassanAhmedshm/case-studies)
-[![Live Work](https://img.shields.io/badge/Live-4g--phone.com-121212?style=flat-square&labelColor=22c55e)](https://www.4g-phone.com)
+[![4g-phone.com](https://img.shields.io/badge/Live-4g--phone.com-121212?style=flat-square&labelColor=18181b)](https://www.4g-phone.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hassan--ahmed--shm-121212?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2)](https://linkedin.com/in/hassan-ahmed-shm)
 [![Email](https://img.shields.io/badge/Email-hassanahmedshm%40gmail.com-121212?style=flat-square&logo=gmail&logoColor=white&labelColor=27272a)](mailto:hassanahmedshm@gmail.com)
 
 </div>
 
 <p align="center">
-  Full-stack developer based in <strong>6th of October City, Egypt</strong>. I build web applications, live storefronts, offline-first mobile tools, and practical AI products from end to end.
+  Full-stack developer from <strong>Egypt</strong>. I build anything from full websites to mobile and desktop applications.
 </p>
 
 ---
 
 ## Selected Work
 
-### `01` · Freelance & Commerce
+### Freelance & Commerce
 
 <p align="center">
   <a href="https://www.4g-phone.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/4g-store-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/cards/4g-store-light.svg" />
-      <img alt="4G Phone Store — Live in production" src="./assets/cards/4g-store-dark.svg" width="100%" />
+      <img alt="4G Phone Store — 4g-phone.com" src="./assets/cards/4g-store-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -49,7 +49,7 @@
   <sub>Architecture write-ups: <a href="https://github.com/HassanAhmedshm/case-studies/tree/main/4g-phone-store">4G Phone Store Case Study</a> · <a href="https://github.com/HassanAhmedshm/case-studies/tree/main/systemy">Systemy Case Study</a> · <a href="https://github.com/HassanAhmedshm/case-studies/tree/main/nava">NAVA Case Study</a></sub>
 </p>
 
-### `02` · Mobile Suite
+### Mobile Suite
 
 <p align="center">
   <a href="https://hassanahmedshm.github.io/#/lifetrack"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/lifetrack-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/lifetrack-light.svg" /><img alt="LifeTrack AI" src="./assets/cards/lifetrack-dark.svg" width="49%" /></picture></a>
@@ -65,7 +65,7 @@
   <sub>Interactive app showcase: <a href="https://hassanahmedshm.github.io/#/lifetrack">LifeTrack Interactive Demo</a> · <a href="https://github.com/HassanAhmedshm/case-studies/tree/main/lifetrack-ai">LifeTrack Case Study</a></sub>
 </p>
 
-### `03` · AI & Simulation
+### AI & Simulation
 
 <p align="center">
   <a href="https://hassanahmedshm.github.io/#/optiscan"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/optiscan-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cards/optiscan-light.svg" /><img alt="Optiscan AI" src="./assets/cards/optiscan-dark.svg" width="32.5%" /></picture></a>
@@ -95,7 +95,6 @@
 
 | Organization | Role / Focus | Period |
 |---|---|---|
-| **Systemy** | Co-Founder · Pre-launch shop-management web app | `Sep 2026 – Present` |
 | **Tarqumi** | Full-Stack Developer Intern · Built learning workflows for Tarqumi LMS using Next.js and Laravel, and built the company's initial public landing page using Three.js | `Jan 2026 – Jun 2026` |
 | **Freelance** | Full-Stack Developer · Storefronts, admin dashboards, and custom web apps | `2024 – Present` |
 | **EYE · 6th of October Club** | Technical AI Speaker | `Nov 2026` |
@@ -111,7 +110,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-      <img alt="Open to full-stack & AI-product engineering roles — hassanahmedshm@gmail.com" src="./assets/footer-dark.svg" width="100%" />
+      <img alt="Open to full-stack engineering roles & freelance work — hassanahmedshm@gmail.com" src="./assets/footer-dark.svg" width="100%" />
     </picture>
   </a>
 </p>

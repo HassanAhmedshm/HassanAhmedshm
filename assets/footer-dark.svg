@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-label="Contact Hassan Ahmed">
-  <rect x="0.5" y="0.5" width="899" height="83" rx="14" fill="#121212" stroke="#27272a" />
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80" role="img" aria-label="Contact Hassan Ahmed">
+  <rect x="0.5" y="0.5" width="899" height="79" rx="14" fill="#121212" stroke="#27272a" />
   <rect x="20" y="1" width="860" height="2" rx="1" fill="#2f80c4" fill-opacity="0.7" />
 
-  <g transform="translate(20, 18) scale(0.095)">
+  <g transform="translate(20, 16) scale(0.095)">
     <path d="M 262.5,95.6 C 262.5,175.6 252.5,245.6 247.5,275.6 C 242.5,310.6 202.5,313.6 197.5,295.6 C 192.5,277.6 227.5,250.6 262.5,240.6 C 292.5,230.6 312.5,220.6 337.5,210.6 C 365.0,199.6 395.0,130.6 382.5,105.6 C 370.0,80.6 317.5,140.0 317.5,235.6 C 317.5,295.6 327.5,355.6 307.5,380.6 C 287.5,410.6 202.5,420.6 157.5,360.6 C 117.5,305.6 117.5,205.6 167.5,150.6 C 192.5,125.6 217.5,120.6 232.5,130.6" fill="none" stroke="#4d9fd8" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
   </g>
 
-  <text x="76" y="37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f4f4f5">Open to full-stack &amp; AI-product engineering roles — remote or Egypt</text>
-  <text x="76" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#a1a1aa">Let's build something fast and practical.</text>
+  <text x="76" y="45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#f4f4f5">Open to full-stack engineering roles &amp; freelance work — remote or Egypt</text>
 
-  <rect x="656" y="24" width="220" height="36" rx="10" fill="rgba(47, 128, 196, 0.14)" stroke="rgba(77, 159, 216, 0.35)" />
-  <text x="766" y="46" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4d9fd8">hassanahmedshm@gmail.com</text>
+  <rect x="656" y="22" width="220" height="36" rx="10" fill="rgba(47, 128, 196, 0.14)" stroke="rgba(77, 159, 216, 0.35)" />
+  <text x="766" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4d9fd8">hassanahmedshm@gmail.com</text>
 </svg>

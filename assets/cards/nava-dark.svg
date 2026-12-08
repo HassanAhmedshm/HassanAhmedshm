@@ -1,24 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="442" height="156" viewBox="0 0 442 156" role="img" aria-label="NAVA">
-  <rect x="0.5" y="0.5" width="441" height="155" rx="14" fill="#121212" stroke="#27272a" />
-
-  <!-- Top Eyebrow + Status -->
-  <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#4d9fd8">02 · FREELANCE</text>
-  <rect x="313" y="17" width="105" height="21" rx="10.5" fill="#18181b" stroke="#27272a" />
-  <text x="365.5" y="31" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#a1a1aa">IN DEVELOPMENT</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="126" viewBox="0 0 442 126" role="img" aria-label="NAVA">
+  <rect x="0.5" y="0.5" width="441" height="125" rx="14" fill="#121212" stroke="#27272a" />
 
   <!-- Title -->
-  <text x="24" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#f4f4f5">NAVA</text>
+  <text x="24" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="-0.3" fill="#f4f4f5">NAVA</text>
 
   <!-- Two crisp body lines -->
-  <text x="24" y="85" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a1a1aa">Bilingual (Arabic &amp; English) fashion storefront</text>
-  <text x="24" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#a1a1aa">and owner admin dashboard with order tracking.</text>
+  <text x="24" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#a1a1aa">Bilingual (Arabic &amp; English) fashion storefront</text>
+  <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" fill="#a1a1aa">and owner admin dashboard with order tracking.</text>
 
-  <!-- Footer chips + CTA -->
-  <rect x="24" y="121" width="74" height="21" rx="6" fill="#18181b" stroke="#2e2e34" />
-  <text x="61" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Storefront</text>
-  <rect x="105" y="121" width="48" height="21" rx="6" fill="#18181b" stroke="#2e2e34" />
-  <text x="129" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Admin</text>
-  <rect x="160" y="121" width="68" height="21" rx="6" fill="#18181b" stroke="#2e2e34" />
-  <text x="194" y="135" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#a1a1aa">Bilingual</text>
-  <text x="418" y="135" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4d9fd8">Case study ↗</text>
+  <!-- CTA -->
+  <text x="418" y="108" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#4d9fd8">Case study ↗</text>
 </svg>
